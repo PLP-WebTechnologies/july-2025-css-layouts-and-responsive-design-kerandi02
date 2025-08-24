@@ -1,0 +1,123 @@
+/* General Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Header */
+.site-header {
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+/* Navigation - Flexbox */
+.site-nav ul {
+    display: flex; /* Flexbox */
+    justify-content: center;
+    list-style: none;
+    background: #333;
+    padding: 0.5rem;
+}
+
+.site-nav ul li {
+    margin: 0 1rem;
+}
+
+.site-nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Main Layout - Grid */
+.site-main {
+    display: grid; /* Grid layout */
+    grid-template-columns: 3fr 1fr;
+    gap: 1.5rem;
+    padding: 1.5rem;
+}
+
+/* Content Area */
+.content {
+    background: #f4f4f4;
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+/* Cards inside Content - Flexbox */
+.card-container {
+    display: flex; /* Flexbox */
+    gap: 1rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 150px;
+    background: white;
+    border: 1px solid #ccc;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 5px;
+}
+
+/* Sidebar */
+.sidebar {
+    background: #f9f9f9;
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+/* Footer */
+.site-footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 1rem;
+}
+
+/* ---------------- */
+/* Media Queries    */
+/* ---------------- */
+
+/* Tablet View */
+@media (max-width: 900px) {
+    .site-main {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .site-nav ul {
+        flex-wrap: wrap;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+    .site-main {
+        grid-template-columns: 1fr; /* Stack content + sidebar */
+    }
+
+    .site-nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .site-nav ul li {
+        margin: 0.5rem 0;
+    }
+}
